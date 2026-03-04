@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | NexusFilms — Our Cinematic Wedding Work</title>
+    <meta name="description"
+        content="Explore our stunning wedding videography portfolio. From bridal entrances to drone shots, see the cinematic quality we bring to every wedding.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { 50: '#FFF9E6', 100: '#FFF0BF', 200: '#FFE699', 300: '#FFD966', 400: '#FFCC33', 500: '#D4A853', 600: '#B8860B', 700: '#8B6914', 800: '#5C4A1C', 900: '#2E2510' },
+                        dark: { 50: '#2a2a2a', 100: '#1e1e1e', 200: '#181818', 300: '#121212', 400: '#0d0d0d', 500: '#0a0a0a' }
+                    },
+                    fontFamily: { heading: ['Playfair Display', 'serif'], body: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-dark-300 text-gray-200">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-500 bg-dark-500/95 nav-blur shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-2">
+                    <svg class="w-8 h-8 text-gold-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z" />
+                    </svg>
+                    <span class="text-xl font-heading font-bold text-white">Nexus<span
+                            class="text-gold-500">Films</span></span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html"
+                        class="text-sm text-gray-300 hover:text-gold-500 transition-colors duration-300">Home</a>
+                    <a href="portfolio.html"
+                        class="text-sm text-gray-300 hover:text-gold-500 transition-colors duration-300 nav-active">Portfolio</a>
+                    <a href="packages.html"
+                        class="text-sm text-gray-300 hover:text-gold-500 transition-colors duration-300">Packages</a>
+                    <a href="testimonials.html"
+                        class="text-sm text-gray-300 hover:text-gold-500 transition-colors duration-300">Testimonials</a>
+                    <a href="contact.html"
+                        class="px-5 py-2.5 bg-gold-500 text-dark-300 text-sm font-semibold rounded hover:bg-gold-400 transition-all duration-300">Contact
+                        Us</a>
+                </div>
+                <button id="menuBtn" class="md:hidden text-white" onclick="toggleMobileMenu()">
+                    <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg id="closeIcon" class="w-7 h-7 hidden" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <div id="mobileMenu" class="hidden md:hidden pb-6 space-y-1 border-t border-gray-800/50 pt-4">
+                <a href="index.html"
+                    class="block text-gray-300 hover:text-gold-500 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Home</a>
+                <a href="portfolio.html"
+                    class="block text-gold-500 font-semibold py-3 px-4 rounded-lg bg-gold-500/10">Portfolio</a>
+                <a href="packages.html"
+                    class="block text-gray-300 hover:text-gold-500 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Packages</a>
+                <a href="testimonials.html"
+                    class="block text-gray-300 hover:text-gold-500 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Testimonials</a>
+                <a href="contact.html"
+                    class="block text-center mt-3 px-5 py-3 bg-gold-500 text-dark-300 font-semibold rounded-lg">Contact
+                    Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-16 bg-dark-300 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute inset-0"
+                style="background-image:radial-gradient(circle at 30% 30%,rgba(212,168,83,.4) 0%,transparent 50%)">
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <p class="text-gold-500 text-sm tracking-[0.3em] uppercase mb-3 fade-in">Our Work</p>
+            <h1 class="font-heading text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-6 fade-in">Wedding <em
+                    class="text-gold-500">Portfolio</em></h1>
+            <p class="text-gray-400 max-w-2xl mx-auto leading-relaxed fade-in">Every frame tells a story. Browse through
+                our curated collection of cinematic wedding moments that we've had the honor of capturing.</p>
+        </div>
+    </section>
+
+    <!-- Filter Tabs -->
+    <section class="bg-dark-400 py-8 sticky top-20 z-40 border-b border-gray-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center gap-3" id="filterContainer">
+                <button class="filter-btn active px-5 py-2.5 border border-gold-500/30 rounded-full text-sm font-medium"
+                    data-filter="all" onclick="filterPortfolio('all', this)">All</button>
+                <button
+                    class="filter-btn px-5 py-2.5 border border-gray-700 rounded-full text-sm font-medium text-gray-400 hover:border-gold-500/50 hover:text-gold-400"
+                    data-filter="highlights" onclick="filterPortfolio('highlights', this)">Highlights</button>
+                <button
+                    class="filter-btn px-5 py-2.5 border border-gray-700 rounded-full text-sm font-medium text-gray-400 hover:border-gold-500/50 hover:text-gold-400"
+                    data-filter="couple" onclick="filterPortfolio('couple', this)">Couple Shots</button>
+                <button
+                    class="filter-btn px-5 py-2.5 border border-gray-700 rounded-full text-sm font-medium text-gray-400 hover:border-gold-500/50 hover:text-gold-400"
+                    data-filter="drone" onclick="filterPortfolio('drone', this)">Drone</button>
+                <button
+                    class="filter-btn px-5 py-2.5 border border-gray-700 rounded-full text-sm font-medium text-gray-400 hover:border-gold-500/50 hover:text-gold-400"
+                    data-filter="ceremony" onclick="filterPortfolio('ceremony', this)">Ceremony</button>
+                <button
+                    class="filter-btn px-5 py-2.5 border border-gray-700 rounded-full text-sm font-medium text-gray-400 hover:border-gold-500/50 hover:text-gold-400"
+                    data-filter="getting-ready" onclick="filterPortfolio('getting-ready', this)">Getting Ready</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="py-16 sm:py-24 bg-dark-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolioGrid">
+
+                <!-- Item 1 - Bridal Entrance -->
+                <div class="portfolio-item img-zoom rounded-xl cursor-pointer card-hover fade-in group relative"
+                    data-category="ceremony highlights"
+                    onclick="openLightbox('images/portfolio-1.png', 'Bridal Entrance', 'The magical moment of the bride walking down the aisle, captured in cinematic detail.')">
+                    <img src="images/portfolio-1.png" alt="Bridal aisle" class="w-full h-80 object-cover rounded-xl">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <span class="text-gold-500 text-xs tracking-widest uppercase mb-1">Ceremony</span>
+                        <p class="text-white font-heading text-xl">Bridal Entrance</p>
+                        <p class="text-gray-300 text-sm mt-1">The magical walk down the aisle</p>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/50 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Item 2 - Golden Hour -->
+                <div class="portfolio-item img-zoom rounded-xl cursor-pointer card-hover fade-in group relative"
+                    data-category="couple highlights"
+                    onclick="openLightbox('images/portfolio-2.png', 'Golden Hour', 'A stunning couple portrait bathed in warm golden sunlight.')">
+                    <img src="images/portfolio-2.png" alt="Couple portrait" class="w-full h-80 object-cover rounded-xl">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <span class="text-gold-500 text-xs tracking-widest uppercase mb-1">Couple Shots</span>
+                        <p class="text-white font-heading text-xl">Golden Hour</p>
+                        <p class="text-gray-300 text-sm mt-1">Warm sunlight, timeless love</p>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/50 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Item 3 - Aerial View -->
+                <div class="portfolio-item img-zoom rounded-xl cursor-pointer card-hover fade-in group relative"
+                    data-category="drone highlights"
+                    onclick="openLightbox('images/portfolio-3.png', 'Aerial View', 'Breathtaking drone cinematography showcasing the grandeur of the venue.')">
+                    <img src="images/portfolio-3.png" alt="Drone shot" class="w-full h-80 object-cover rounded-xl">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <span class="text-gold-500 text-xs tracking-widest uppercase mb-1">Drone</span>
+                        <p class="text-white font-heading text-xl">Aerial View</p>
+                        <p class="text-gray-300 text-sm mt-1">The grandeur from above</p>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/50 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Item 4 - Ring Details -->
+                <div class="portfolio-item img-zoom rounded-xl cursor-pointer card-hover fade-in group relative"
+                    data-category="getting-ready highlights"
+                    onclick="openLightbox('images/portfolio-4.png', 'Ring Details', 'Macro shots capturing the intricate beauty of wedding jewelry.')">
+                    <img src="images/portfolio-4.png" alt="Ring details" class="w-full h-80 object-cover rounded-xl">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <span class="text-gold-500 text-xs tracking-widest uppercase mb-1">Getting Ready</span>
+                        <p class="text-white font-heading text-xl">Ring Details</p>
+                        <p class="text-gray-300 text-sm mt-1">Beauty in the details</p>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/50 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Item 5 - Sacred Ceremony -->
+                <div class="portfolio-item img-zoom rounded-xl cursor-pointer card-hover fade-in group relative"
+                    data-category="ceremony"
+                    onclick="openLightbox('images/portfolio-5.png', 'Sacred Ceremony', 'The emotional heart of every wedding — vows, rituals, and sacred traditions.')">
+                    <img src="images/portfolio-5.png" alt="Wedding ceremony"
+                        class="w-full h-80 object-cover rounded-xl">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <span class="text-gold-500 text-xs tracking-widest uppercase mb-1">Ceremony</span>
+                        <p class="text-white font-heading text-xl">Sacred Ceremony</p>
+                        <p class="text-gray-300 text-sm mt-1">Vows and sacred traditions</p>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/50 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Item 6 - First Dance -->
+                <div class="portfolio-item img-zoom rounded-xl cursor-pointer card-hover fade-in group relative"
+                    data-category="couple highlights"
+                    onclick="openLightbox('images/portfolio-6.png', 'First Dance', 'The romantic first dance — an iconic moment of pure joy.')">
+                    <img src="images/portfolio-6.png" alt="First dance" class="w-full h-80 object-cover rounded-xl">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <span class="text-gold-500 text-xs tracking-widest uppercase mb-1">Couple Shots</span>
+                        <p class="text-white font-heading text-xl">First Dance</p>
+                        <p class="text-gray-300 text-sm mt-1">Dancing into forever</p>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/50 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Item 7 - Getting Ready -->
+                <div class="portfolio-item img-zoom rounded-xl cursor-pointer card-hover fade-in group relative"
+                    data-category="getting-ready"
+                    onclick="openLightbox('images/portfolio-7.png', 'Getting Ready', 'Behind-the-scenes bridal prep — nerves, excitement, and anticipation.')">
+                    <img src="images/portfolio-7.png" alt="Bridal prep" class="w-full h-80 object-cover rounded-xl">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <span class="text-gold-500 text-xs tracking-widest uppercase mb-1">Getting Ready</span>
+                        <p class="text-white font-heading text-xl">Getting Ready</p>
+                        <p class="text-gray-300 text-sm mt-1">The anticipation before forever</p>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/50 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Item 8 - Royal Elegance -->
+                <div class="portfolio-item img-zoom rounded-xl cursor-pointer card-hover fade-in group relative"
+                    data-category="couple drone"
+                    onclick="openLightbox('images/portfolio-8.png', 'Royal Elegance', 'A regal couple portrait in a grand palace setting.')">
+                    <img src="images/portfolio-8.png" alt="Palace couple" class="w-full h-80 object-cover rounded-xl">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <span class="text-gold-500 text-xs tracking-widest uppercase mb-1">Couple Shots</span>
+                        <p class="text-white font-heading text-xl">Royal Elegance</p>
+                        <p class="text-gray-300 text-sm mt-1">Grandeur meets romance</p>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/50 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Item 9 - Celebration -->
+                <div class="portfolio-item img-zoom rounded-xl cursor-pointer card-hover fade-in group relative"
+                    data-category="ceremony highlights"
+                    onclick="openLightbox('images/portfolio-9.png', 'Celebration', 'Confetti, cheers, and pure joy — the celebration of a lifetime.')">
+                    <img src="images/portfolio-9.png" alt="Confetti celebration"
+                        class="w-full h-80 object-cover rounded-xl">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+                        <span class="text-gold-500 text-xs tracking-widest uppercase mb-1">Ceremony</span>
+                        <p class="text-white font-heading text-xl">Celebration</p>
+                        <p class="text-gray-300 text-sm mt-1">Pure joy and confetti</p>
+                    </div>
+                    <div
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/50 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                        </svg>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 z-[60] bg-black/95 hidden items-center justify-center p-4"
+        onclick="if(event.target===this)closeLightbox()">
+        <button class="absolute top-6 right-6 text-white text-4xl hover:text-gold-500 transition-colors z-10"
+            onclick="closeLightbox()">&times;</button>
+        <div class="max-w-5xl w-full flex flex-col items-center">
+            <img id="lightboxImg" src="" alt="Preview" class="max-w-full max-h-[75vh] rounded-xl shadow-2xl">
+            <div class="mt-6 text-center">
+                <h3 id="lightboxTitle" class="font-heading text-2xl text-white"></h3>
+                <p id="lightboxDesc" class="text-gray-400 mt-2 max-w-lg mx-auto"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="py-20 bg-dark-300 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute inset-0"
+                style="background-image:radial-gradient(circle at 50% 50%,rgba(212,168,83,.3) 0%,transparent 60%)">
+            </div>
+        </div>
+        <div class="max-w-3xl mx-auto px-4 text-center relative z-10 fade-in">
+            <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mb-4">Love What You See?</h2>
+            <p class="text-gray-400 mb-8 leading-relaxed">Let's create something equally stunning for your wedding day.
+                Get in touch to discuss your vision.</p>
+            <a href="contact.html"
+                class="inline-block px-8 py-3.5 bg-gold-500 text-dark-300 font-semibold rounded hover:bg-gold-400 transition-all duration-300 hover:shadow-lg hover:shadow-gold-500/20">Book
+                a Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-dark-500 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 mb-12">
+                <div>
+                    <a href="index.html" class="flex items-center gap-2 mb-4">
+                        <svg class="w-7 h-7 text-gold-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z" />
+                        </svg>
+                        <span class="text-lg font-heading font-bold text-white">Nexus<span
+                                class="text-gold-500">Films</span></span>
+                    </a>
+                    <p class="text-gray-500 text-sm leading-relaxed">Premium cinematic wedding videography. Crafting
+                        timeless love stories since 2020.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <div class="space-y-2">
+                        <a href="index.html"
+                            class="block text-gray-400 text-sm hover:text-gold-500 transition-colors">Home</a>
+                        <a href="portfolio.html"
+                            class="block text-gray-400 text-sm hover:text-gold-500 transition-colors">Portfolio</a>
+                        <a href="packages.html"
+                            class="block text-gray-400 text-sm hover:text-gold-500 transition-colors">Packages</a>
+                        <a href="testimonials.html"
+                            class="block text-gray-400 text-sm hover:text-gold-500 transition-colors">Testimonials</a>
+                        <a href="contact.html"
+                            class="block text-gray-400 text-sm hover:text-gold-500 transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Connect</h4>
+                    <div class="space-y-2 text-gray-400 text-sm">
+                        <p>📧 hello@nexusfilms.in</p>
+                        <p>📞 +91 98765 43210</p>
+                        <p>📍 Mumbai, India</p>
+                    </div>
+                    <div class="flex gap-3 mt-4">
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-dark-200 border border-gray-700 rounded-lg hover:border-gold-500 hover:text-gold-500 text-gray-400 transition-all"
+                            aria-label="Instagram">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-dark-200 border border-gray-700 rounded-lg hover:border-gold-500 hover:text-gold-500 text-gray-400 transition-all"
+                            aria-label="YouTube">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-gray-600 text-sm">&copy; 2026 NexusFilms. All rights reserved.</p>
+                <p class="text-gray-700 text-xs">Crafted with ❤️ for timeless wedding stories</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/portfolio.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials | NexusFilms — What Our Couples Say</title>
+    <meta name="description"
+        content="Read heartfelt reviews from our happy couples. See why NexusFilms is the most trusted wedding videography team.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { 50: '#FFF9E6', 100: '#FFF0BF', 200: '#FFE699', 300: '#FFD966', 400: '#FFCC33', 500: '#D4A853', 600: '#B8860B', 700: '#8B6914', 800: '#5C4A1C', 900: '#2E2510' },
+                        dark: { 50: '#2a2a2a', 100: '#1e1e1e', 200: '#181818', 300: '#121212', 400: '#0d0d0d', 500: '#0a0a0a' }
+                    },
+                    fontFamily: { heading: ['Playfair Display', 'serif'], body: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-dark-300 text-gray-200">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-500 bg-dark-500/95 nav-blur shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-2">
+                    <svg class="w-8 h-8 text-gold-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z" />
+                    </svg>
+                    <span class="text-xl font-heading font-bold text-white">Nexus<span
+                            class="text-gold-500">Films</span></span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html"
+                        class="text-sm text-gray-300 hover:text-gold-500 transition-colors duration-300">Home</a>
+                    <a href="portfolio.html"
+                        class="text-sm text-gray-300 hover:text-gold-500 transition-colors duration-300">Portfolio</a>
+                    <a href="packages.html"
+                        class="text-sm text-gray-300 hover:text-gold-500 transition-colors duration-300">Packages</a>
+                    <a href="testimonials.html"
+                        class="text-sm text-gray-300 hover:text-gold-500 transition-colors duration-300 nav-active">Testimonials</a>
+                    <a href="contact.html"
+                        class="px-5 py-2.5 bg-gold-500 text-dark-300 text-sm font-semibold rounded hover:bg-gold-400 transition-all duration-300">Contact
+                        Us</a>
+                </div>
+                <button id="menuBtn" class="md:hidden text-white" onclick="toggleMobileMenu()">
+                    <svg id="menuIcon" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg id="closeIcon" class="w-7 h-7 hidden" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <div id="mobileMenu" class="hidden md:hidden pb-6 space-y-1 border-t border-gray-800/50 pt-4">
+                <a href="index.html"
+                    class="block text-gray-300 hover:text-gold-500 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Home</a>
+                <a href="portfolio.html"
+                    class="block text-gray-300 hover:text-gold-500 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Portfolio</a>
+                <a href="packages.html"
+                    class="block text-gray-300 hover:text-gold-500 py-3 px-4 rounded-lg hover:bg-white/5 transition-all">Packages</a>
+                <a href="testimonials.html"
+                    class="block text-gold-500 font-semibold py-3 px-4 rounded-lg bg-gold-500/10">Testimonials</a>
+                <a href="contact.html"
+                    class="block text-center mt-3 px-5 py-3 bg-gold-500 text-dark-300 font-semibold rounded-lg">Contact
+                    Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="pt-32 pb-16 bg-dark-300 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute inset-0"
+                style="background-image:radial-gradient(circle at 50% 50%,rgba(212,168,83,.4) 0%,transparent 50%)">
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <p class="text-gold-500 text-sm tracking-[0.3em] uppercase mb-3 fade-in">Reviews</p>
+            <h1 class="font-heading text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-6 fade-in">What Our Couples
+                <em class="text-gold-500">Say</em></h1>
+            <p class="text-gray-400 max-w-2xl mx-auto leading-relaxed fade-in">Real stories from real couples. Their
+                words mean everything to us and fuel our passion for creating beautiful wedding films.</p>
+        </div>
+    </section>
+
+    <!-- Featured Testimonial -->
+    <section class="py-16 bg-dark-400 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5"
+            style="background:radial-gradient(ellipse at center,rgba(212,168,83,.2) 0%,transparent 70%)"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="fade-in bg-dark-200 border border-gold-500/30 rounded-2xl p-8 sm:p-12 relative">
+                <div class="absolute top-0 left-0 w-full h-1 shimmer-border rounded-t-2xl"></div>
+                <span class="quote-mark top-4 left-6">"</span>
+                <div class="text-center relative z-10">
+                    <div class="flex justify-center gap-1 mb-6">
+                        <span class="star text-2xl">★</span><span class="star text-2xl">★</span><span
+                            class="star text-2xl">★</span><span class="star text-2xl">★</span><span
+                            class="star text-2xl">★</span>
+                    </div>
+                    <p class="text-gray-300 text-lg sm:text-xl italic leading-relaxed mb-8 max-w-3xl mx-auto">"Our
+                        wedding film was beyond anything we could have imagined. Every single moment was captured so
+                        beautifully — we cry every time we watch it. The team's attention to detail, from the golden
+                        hour shots to the intimate ceremony moments, was truly extraordinary. This isn't just a video —
+                        it's a cinematic masterpiece."</p>
+                    <div class="flex items-center justify-center gap-4">
+                        <div
+                            class="w-14 h-14 rounded-full gold-gradient flex items-center justify-center text-dark-300 font-bold text-lg">
+                            PA</div>
+                        <div class="text-left">
+                            <p class="text-white font-heading text-lg font-semibold">Priya & Arjun</p>
+                            <p class="text-gold-500 text-sm">Mumbai, 2025 — Gold Package</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Testimonials Grid -->
+    <section class="py-20 sm:py-28 bg-dark-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <p class="text-gold-500 text-sm tracking-[0.3em] uppercase mb-3">More Stories</p>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">Hear From Our Happy Couples</h2>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Testimonial 1 -->
+                <div class="card-hover fade-in bg-dark-200 border border-gray-800 rounded-xl p-8 relative group">
+                    <span class="quote-mark -top-2 left-4 group-hover:text-gold-500/20 transition-colors">"</span>
+                    <div class="relative z-10">
+                        <div class="flex gap-1 mb-4"><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span></div>
+                        <p class="text-gray-400 italic leading-relaxed mb-6">"Professional, creative, and incredibly
+                            passionate about their craft. The drone shots and cinematic color grading made our video
+                            look like a Bollywood movie! We couldn't be happier with the result."</p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-dark-300 font-bold text-sm">
+                                RS</div>
+                            <div>
+                                <p class="text-white font-semibold text-sm">Riya & Sahil</p>
+                                <p class="text-gray-500 text-xs">Delhi, 2024 — Platinum Package</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="card-hover fade-in bg-dark-200 border border-gray-800 rounded-xl p-8 relative group">
+                    <span class="quote-mark -top-2 left-4 group-hover:text-gold-500/20 transition-colors">"</span>
+                    <div class="relative z-10">
+                        <div class="flex gap-1 mb-4"><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span></div>
+                        <p class="text-gray-400 italic leading-relaxed mb-6">"From the first meeting to the final
+                            delivery, everything was seamless. They captured emotions we didn't even know were
+                            happening. Worth every single rupee! The highlight reel made our families emotional."</p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-dark-300 font-bold text-sm">
+                                NK</div>
+                            <div>
+                                <p class="text-white font-semibold text-sm">Neha & Karan</p>
+                                <p class="text-gray-500 text-xs">Jaipur, 2025 — Gold Package</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="card-hover fade-in bg-dark-200 border border-gray-800 rounded-xl p-8 relative group">
+                    <span class="quote-mark -top-2 left-4 group-hover:text-gold-500/20 transition-colors">"</span>
+                    <div class="relative z-10">
+                        <div class="flex gap-1 mb-4"><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span></div>
+                        <p class="text-gray-400 italic leading-relaxed mb-6">"We watched our wedding film on our
+                            anniversary and it felt like we were reliving the day all over again. NexusFilms captured
+                            not just moments, but the very essence of our love story. Absolutely magical!"</p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-dark-300 font-bold text-sm">
+                                AS</div>
+                            <div>
+                                <p class="text-white font-semibold text-sm">Ananya & Shubham</p>
+                                <p class="text-gray-500 text-xs">Pune, 2024 — Gold Package</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="card-hover fade-in bg-dark-200 border border-gray-800 rounded-xl p-8 relative group">
+                    <span class="quote-mark -top-2 left-4 group-hover:text-gold-500/20 transition-colors">"</span>
+                    <div class="relative z-10">
+                        <div class="flex gap-1 mb-4"><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span></div>
+                        <p class="text-gray-400 italic leading-relaxed mb-6">"The team was so discreet yet managed to
+                            capture every important moment. The getting-ready shots were stunning, and the ceremony
+                            coverage was perfection. They made the entire process stress-free!"</p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-dark-300 font-bold text-sm">
+                                MV</div>
+                            <div>
+                                <p class="text-white font-semibold text-sm">Meera & Vikram</p>
+                                <p class="text-gray-500 text-xs">Udaipur, 2025 — Platinum Package</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="card-hover fade-in bg-dark-200 border border-gray-800 rounded-xl p-8 relative group">
+                    <span class="quote-mark -top-2 left-4 group-hover:text-gold-500/20 transition-colors">"</span>
+                    <div class="relative z-10">
+                        <div class="flex gap-1 mb-4"><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span></div>
+                        <p class="text-gray-400 italic leading-relaxed mb-6">"We had a destination wedding in Goa and
+                            the NexusFilms team traveled with us. The drone shots of the beach ceremony were absolutely
+                            breathtaking. Our friends and family can't stop watching the film!"</p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-dark-300 font-bold text-sm">
+                                TR</div>
+                            <div>
+                                <p class="text-white font-semibold text-sm">Tanya & Rohit</p>
+                                <p class="text-gray-500 text-xs">Goa, 2024 — Platinum Package</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div class="card-hover fade-in bg-dark-200 border border-gray-800 rounded-xl p-8 relative group">
+                    <span class="quote-mark -top-2 left-4 group-hover:text-gold-500/20 transition-colors">"</span>
+                    <div class="relative z-10">
+                        <div class="flex gap-1 mb-4"><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span><span
+                                class="star text-lg">★</span><span class="star text-lg">★</span></div>
+                        <p class="text-gray-400 italic leading-relaxed mb-6">"Being on a budget, we chose the Silver
+                            package but the quality we received was top-notch. The highlight video was beautiful, and
+                            the team was professional throughout. Highly recommend for any wedding!"</p>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-dark-300 font-bold text-sm">
+                                SD</div>
+                            <div>
+                                <p class="text-white font-semibold text-sm">Sneha & Deepak</p>
+                                <p class="text-gray-500 text-xs">Bangalore, 2025 — Silver Package</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-dark-400">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="fade-in p-6 bg-dark-200 rounded-xl border border-gray-800">
+                    <p class="text-3xl font-bold text-gold-500 mb-1">200+</p>
+                    <p class="text-gray-400 text-sm">Happy Couples</p>
+                </div>
+                <div class="fade-in p-6 bg-dark-200 rounded-xl border border-gray-800">
+                    <p class="text-3xl font-bold text-gold-500 mb-1">5.0</p>
+                    <p class="text-gray-400 text-sm">Average Rating</p>
+                </div>
+                <div class="fade-in p-6 bg-dark-200 rounded-xl border border-gray-800">
+                    <p class="text-3xl font-bold text-gold-500 mb-1">100%</p>
+                    <p class="text-gray-400 text-sm">Would Recommend</p>
+                </div>
+                <div class="fade-in p-6 bg-dark-200 rounded-xl border border-gray-800">
+                    <p class="text-3xl font-bold text-gold-500 mb-1">50+</p>
+                    <p class="text-gray-400 text-sm">Awards Won</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-dark-300 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute inset-0"
+                style="background-image:radial-gradient(circle at 50% 50%,rgba(212,168,83,.3) 0%,transparent 60%)">
+            </div>
+        </div>
+        <div class="max-w-3xl mx-auto px-4 text-center relative z-10 fade-in">
+            <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white mb-4">Ready to Join Our Family?</h2>
+            <p class="text-gray-400 mb-8 leading-relaxed">Your wedding story deserves to be told beautifully. Let's
+                create a film you'll cherish forever.</p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="contact.html"
+                    class="px-8 py-3.5 bg-gold-500 text-dark-300 font-semibold rounded hover:bg-gold-400 transition-all duration-300 hover:shadow-lg hover:shadow-gold-500/20">Book
+                    Your Wedding</a>
+                <a href="packages.html"
+                    class="px-8 py-3.5 border-2 border-gold-500 text-gold-500 font-semibold rounded hover:bg-gold-500 hover:text-dark-300 transition-all duration-300">View
+                    Packages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-dark-500 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 mb-12">
+                <div>
+                    <a href="index.html" class="flex items-center gap-2 mb-4">
+                        <svg class="w-7 h-7 text-gold-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z" />
+                        </svg>
+                        <span class="text-lg font-heading font-bold text-white">Nexus<span
+                                class="text-gold-500">Films</span></span>
+                    </a>
+                    <p class="text-gray-500 text-sm leading-relaxed">Premium cinematic wedding videography. Crafting
+                        timeless love stories since 2020.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <div class="space-y-2">
+                        <a href="index.html"
+                            class="block text-gray-400 text-sm hover:text-gold-500 transition-colors">Home</a>
+                        <a href="portfolio.html"
+                            class="block text-gray-400 text-sm hover:text-gold-500 transition-colors">Portfolio</a>
+                        <a href="packages.html"
+                            class="block text-gray-400 text-sm hover:text-gold-500 transition-colors">Packages</a>
+                        <a href="testimonials.html"
+                            class="block text-gray-400 text-sm hover:text-gold-500 transition-colors">Testimonials</a>
+                        <a href="contact.html"
+                            class="block text-gray-400 text-sm hover:text-gold-500 transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Connect</h4>
+                    <div class="space-y-2 text-gray-400 text-sm">
+                        <p>📧 hello@nexusfilms.in</p>
+                        <p>📞 +91 98765 43210</p>
+                        <p>📍 Mumbai, India</p>
+                    </div>
+                    <div class="flex gap-3 mt-4">
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-dark-200 border border-gray-700 rounded-lg hover:border-gold-500 hover:text-gold-500 text-gray-400 transition-all"
+                            aria-label="Instagram">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 flex items-center justify-center bg-dark-200 border border-gray-700 rounded-lg hover:border-gold-500 hover:text-gold-500 text-gray-400 transition-all"
+                            aria-label="YouTube">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-gray-600 text-sm">&copy; 2026 NexusFilms. All rights reserved.</p>
+                <p class="text-gray-700 text-xs">Crafted with ❤️ for timeless wedding stories</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,204 @@
+/* ==========================================
+   NexusFilms — Global Styles
+   ========================================== */
+
+/* --- Base --- */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.font-heading {
+    font-family: 'Playfair Display', serif;
+}
+
+/* --- Navigation --- */
+.nav-blur {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.nav-active {
+    color: #D4A853 !important;
+    position: relative;
+}
+
+.nav-active::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #D4A853, #FFD966);
+    border-radius: 1px;
+}
+
+/* --- Gradient Utilities --- */
+.gold-gradient {
+    background: linear-gradient(135deg, #D4A853, #FFD966, #B8860B);
+}
+
+/* --- Animations --- */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+.shimmer-border {
+    background: linear-gradient(90deg, transparent, rgba(212, 168, 83, .3), transparent);
+    background-size: 200% 100%;
+    animation: shimmer 3s infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.float-anim {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes pulse-gold {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(212, 168, 83, .4); }
+    50% { box-shadow: 0 0 20px 5px rgba(212, 168, 83, .1); }
+}
+
+.pulse-gold {
+    animation: pulse-gold 2s ease-in-out infinite;
+}
+
+/* --- Cards --- */
+.card-hover {
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 60px rgba(212, 168, 83, .15);
+}
+
+/* --- Image Zoom --- */
+.img-zoom {
+    overflow: hidden;
+}
+
+.img-zoom img {
+    transition: transform .6s ease;
+}
+
+.img-zoom:hover img {
+    transform: scale(1.08);
+}
+
+/* --- Stars --- */
+.star {
+    color: #FFD966;
+}
+
+
+/* ==========================================
+   Portfolio Page
+   ========================================== */
+
+.filter-btn {
+    transition: all .3s ease;
+}
+
+.filter-btn.active {
+    background: linear-gradient(135deg, #D4A853, #FFD966, #B8860B);
+    color: #121212;
+    border-color: transparent;
+}
+
+.portfolio-item {
+    transition: opacity .5s ease, transform .5s ease;
+}
+
+.portfolio-item.hidden-item {
+    opacity: 0;
+    transform: scale(.8);
+    position: absolute;
+    pointer-events: none;
+}
+
+.portfolio-grid {
+    position: relative;
+}
+
+#lightbox {
+    transition: opacity .3s ease;
+}
+
+
+/* ==========================================
+   Packages Page
+   ========================================== */
+
+.feature-icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.package-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.package-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+}
+
+
+/* ==========================================
+   Testimonials Page
+   ========================================== */
+
+.quote-mark {
+    font-size: 5rem;
+    line-height: 1;
+    color: rgba(212, 168, 83, .15);
+    font-family: 'Playfair Display', serif;
+    position: absolute;
+}
+
+
+/* ==========================================
+   Contact Page
+   ========================================== */
+
+.form-input {
+    transition: border-color .3s ease, box-shadow .3s ease;
+}
+
+.form-input:focus {
+    box-shadow: 0 0 0 3px rgba(212, 168, 83, .1);
+}
+
+@keyframes success-check {
+    0% { transform: scale(0); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.success-anim {
+    animation: success-check .5s ease-out;
+}
